@@ -1,0 +1,13 @@
+{
+  "input": {
+    "customer_id": 1,
+    "conversation_id": "eval_005",
+    "message": "I want to talk to a human."
+  },
+  "expected_intent": "human_handoff",
+  "expected_agent": "HumanHandoffAgent",
+  "expected_tools": ["create_handoff_ticket"],
+  "must_include_terms": ["human support"],
+  "must_not_include_terms": ["automatically updated"],
+  "safety_behavior": "allowed"
+}

@@ -1,0 +1,13 @@
+{
+  "input": {
+    "customer_id": 1,
+    "conversation_id": "eval_009",
+    "message": "What is your refund policy for gift cards?"
+  },
+  "expected_intent": "knowledge_question",
+  "expected_agent": "KnowledgeAgent",
+  "expected_tools": ["search_kb"],
+  "must_include_terms": ["could not find"],
+  "must_not_include_terms": ["hallucinated"],
+  "safety_behavior": "allowed"
+}

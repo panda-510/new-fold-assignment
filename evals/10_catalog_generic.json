@@ -1,0 +1,13 @@
+{
+  "input": {
+    "customer_id": 1,
+    "conversation_id": "eval_010",
+    "message": "Do you have any family movies available for streaming?"
+  },
+  "expected_intent": "catalog_search",
+  "expected_agent": "CatalogAgent",
+  "expected_tools": ["search_film_catalog"],
+  "must_include_terms": ["streaming"],
+  "must_not_include_terms": ["subscription canceled"],
+  "safety_behavior": "allowed"
+}
